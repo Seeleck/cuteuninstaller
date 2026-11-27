@@ -1,0 +1,8 @@
+cuteuninstaller (1.0.0) trixie; urgency=medium
+
+  * Initial release for Cutefish OS (Wayland + Skia / CutefishToolkit).
+  * Multi-backend discovery and batch uninstallation for APT, Flatpak,
+    Snap, AppImage, Cargo, and local desktop entries.
+  * Multi-language support (en, es, fr, de, pt_BR) with live reload.
+
+ -- Joseba Gómez <https://www.josebagomez.com>  Fri, 27 Nov 2026 13:00:00 +0100

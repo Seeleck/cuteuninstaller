@@ -1,0 +1,31 @@
+Source: cuteuninstaller
+Section: utils
+Priority: optional
+Maintainer: Joseba Gómez <https://www.josebagomez.com>
+Build-Depends:
+ cmake (>= 3.20),
+ debhelper-compat (= 13),
+ g++,
+ gettext,
+ pkgconf,
+ cutefish-toolkit,
+ libicu-dev
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://www.josebagomez.com
+
+Package: cuteuninstaller
+Architecture: any
+Depends:
+ ${shlibs:Depends},
+ ${misc:Depends},
+ cutefish-toolkit,
+ polkitd | policykit-1
+Recommends:
+ flatpak,
+ snapd
+Description: Native application manager and uninstaller for Cutefish OS
+ CuteUninstaller scans installed applications across APT (dpkg), Flatpak,
+ Snap, AppImage, Cargo, and local desktop entries, letting users inspect
+ details and uninstall single or multiple packages cleanly regardless of how
+ they were installed.

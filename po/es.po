@@ -1,0 +1,470 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cutefish-apps\n"
+"Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
+"POT-Creation-Date: 2026-11-27 12:50+0100\n"
+"PO-Revision-Date: 2026-11-27 12:35+0100\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/app_entry.cpp src/main_window.cpp
+msgid "All"
+msgstr "Todos"
+
+#: src/app_entry.cpp src/main_window.cpp src/package_scanner.cpp
+msgid "Local"
+msgstr "Local"
+
+#: src/app_entry.cpp
+msgid "Unknown"
+msgstr "Desconocido"
+
+#: src/detail_panel.cpp
+msgid "Information"
+msgstr "Información"
+
+#: src/detail_panel.cpp
+#, python-brace-format
+msgid "Version {version}"
+msgstr "Versión {version}"
+
+#: src/detail_panel.cpp
+msgid "No description available."
+msgstr "Sin descripción disponible."
+
+#: src/detail_panel.cpp src/main_window.cpp
+msgid "Manager"
+msgstr "Gestor"
+
+#: src/detail_panel.cpp src/main_window.cpp
+msgid "Size"
+msgstr "Tamaño"
+
+#: src/detail_panel.cpp src/main_window.cpp
+msgid "Installed"
+msgstr "Instalado"
+
+#: src/detail_panel.cpp
+msgid "Package"
+msgstr "Paquete"
+
+#: src/detail_panel.cpp
+msgid "Path"
+msgstr "Ruta"
+
+#: src/detail_panel.cpp
+msgid "Architecture"
+msgstr "Arquitectura"
+
+#: src/detail_panel.cpp
+#, python-brace-format
+msgid "{n} application selected"
+msgid_plural "{n} applications selected"
+msgstr[0] "{n} aplicación seleccionada"
+msgstr[1] "{n} aplicaciones seleccionadas"
+
+#: src/detail_panel.cpp
+#, python-brace-format
+msgid "{n} manager"
+msgid_plural "{n} managers"
+msgstr[0] "{n} gestor"
+msgstr[1] "{n} gestores"
+
+#: src/detail_panel.cpp
+#, python-brace-format
+msgid "{size} total · {managers}"
+msgstr "{size} en total · {managers}"
+
+#: src/detail_panel.cpp
+#, python-brace-format
+msgid "and {n} more"
+msgstr "y {n} más"
+
+#: src/detail_panel.cpp
+msgid "Selection summary"
+msgstr "Información del conjunto"
+
+#: src/detail_panel.cpp
+msgid "Selection"
+msgstr "Selección"
+
+#: src/detail_panel.cpp
+msgid "Total size"
+msgstr "Tamaño total"
+
+#: src/detail_panel.cpp
+msgid "Most recent"
+msgstr "Más reciente"
+
+#: src/detail_panel.cpp
+msgid "Managers"
+msgstr "Gestores"
+
+#: src/detail_panel.cpp
+msgid "Largest"
+msgstr "Más pesada"
+
+#: src/detail_panel.cpp
+msgid "Packages"
+msgstr "Paquetes"
+
+#: src/detail_panel.cpp
+#, python-brace-format
+msgid "{n} application"
+msgid_plural "{n} applications"
+msgstr[0] "{n} aplicación"
+msgstr[1] "{n} aplicaciones"
+
+#: src/detail_panel.cpp
+msgid "Uninstall application"
+msgstr "Eliminar aplicación"
+
+#: src/detail_panel.cpp
+msgid "Select an application to view its details"
+msgstr "Selecciona una aplicación para ver sus detalles"
+
+#: src/detail_panel.cpp
+#, python-brace-format
+msgid "Uninstall {n} application"
+msgid_plural "Uninstall {n} applications"
+msgstr[0] "Eliminar {n} aplicación"
+msgstr[1] "Eliminar {n} aplicaciones"
+
+#: src/main_window.cpp
+msgid "Application"
+msgstr "Aplicación"
+
+#: src/main_window.cpp
+msgid "No applications found"
+msgstr "No se encontraron aplicaciones"
+
+#: src/main_window.cpp
+msgid "Try changing the package manager filter or clearing the search."
+msgstr "Prueba a cambiar el filtro de gestor o limpia la búsqueda."
+
+#: src/main_window.cpp
+msgid "Reset filters"
+msgstr "Restablecer filtros"
+
+#: src/main_window.cpp
+msgid "Scanning installed applications..."
+msgstr "Buscando aplicaciones instaladas..."
+
+#: src/main_window.cpp
+msgid "Analyzing APT, Flatpak, Snap, AppImage, and Cargo packages."
+msgstr "Analizando paquetes APT, Flatpak, Snap, AppImage y Cargo."
+
+#: src/main_window.cpp
+msgid "Could not uninstall the selection."
+msgstr "No se pudo desinstalar la selección."
+
+#: src/main_window.cpp
+msgid "Uninstall"
+msgstr "Eliminar"
+
+#: src/main_window.cpp
+msgid "Refresh"
+msgstr "Actualizar"
+
+#: src/main_window.cpp
+msgid "Filter by package manager"
+msgstr "Filtrar por gestor de paquetes"
+
+#: src/main_window.cpp
+msgid "Name"
+msgstr "Nombre"
+
+#: src/main_window.cpp
+msgid "Date"
+msgstr "Fecha"
+
+#: src/main_window.cpp
+msgid "Sort list"
+msgstr "Ordenar listado"
+
+#: src/main_window.cpp
+msgid "Search apps..."
+msgstr "Buscar app..."
+
+#: src/main_window.cpp
+msgid "About CuteUninstaller"
+msgstr "Acerca de CuteUninstaller"
+
+#: src/main_window.cpp
+msgid "Quit"
+msgstr "Salir"
+
+#: src/main_window.cpp
+msgid "File"
+msgstr "Archivo"
+
+#: src/main_window.cpp
+msgid "Refresh List"
+msgstr "Actualizar listado"
+
+#: src/main_window.cpp
+msgid "Select All"
+msgstr "Seleccionar todo"
+
+#: src/main_window.cpp
+msgid "Deselect All"
+msgstr "Deseleccionar todo"
+
+#: src/main_window.cpp
+msgid "Uninstall Selected..."
+msgstr "Eliminar selección..."
+
+#: src/main_window.cpp
+msgid "View"
+msgstr "Ver"
+
+#: src/main_window.cpp
+msgid "Sort by Size"
+msgstr "Ordenar por tamaño"
+
+#: src/main_window.cpp
+msgid "Sort by Name"
+msgstr "Ordenar por nombre"
+
+#: src/main_window.cpp
+msgid "Sort by Date"
+msgstr "Ordenar por fecha"
+
+#: src/main_window.cpp
+msgid "Sort by Manager"
+msgstr "Ordenar por gestor"
+
+#: src/main_window.cpp
+msgid "Ascending Order"
+msgstr "Orden ascendente"
+
+#: src/main_window.cpp
+msgid "Help"
+msgstr "Ayuda"
+
+#: src/main_window.cpp
+#, python-brace-format
+msgid "Uninstall {name}..."
+msgstr "Eliminar {name}..."
+
+#: src/main_window.cpp
+msgid "Deselect"
+msgstr "Deseleccionar"
+
+#: src/main_window.cpp
+msgid "Select"
+msgstr "Seleccionar"
+
+#: src/main_window.cpp
+msgid "Copy Package Name"
+msgstr "Copiar nombre del paquete"
+
+#: src/main_window.cpp
+#, python-brace-format
+msgid "Copied \"{name}\""
+msgstr "Copiado «{name}»"
+
+#: src/main_window.cpp
+msgid "Open Location"
+msgstr "Abrir ubicación"
+
+#: src/main_window.cpp
+msgid ""
+"Inspect and uninstall applications across APT, Flatpak, Snap, AppImage, and Cargo.\n"
+"\n"
+"Creator: {author}\n"
+"Build date: {date}"
+msgstr ""
+"Inspecciona y desinstala aplicaciones instaladas mediante APT, Flatpak, Snap, AppImage y Cargo.\n"
+"\n"
+"Creador: {author}\n"
+"Fecha de compilación: {date}"
+
+#: src/main_window.cpp
+#, python-brace-format
+msgid "Catalog updated: {n} application"
+msgid_plural "Catalog updated: {n} applications"
+msgstr[0] "Catálogo actualizado: {n} aplicación"
+msgstr[1] "Catálogo actualizado: {n} aplicaciones"
+
+#: src/main_window.cpp
+#, python-brace-format
+msgid "{n} application shown"
+msgid_plural "{n} applications shown"
+msgstr[0] "{n} aplicación mostrada"
+msgstr[1] "{n} aplicaciones mostradas"
+
+#: src/main_window.cpp
+#, python-brace-format
+msgid "Space used: {size}"
+msgstr "Espacio ocupado: {size}"
+
+#: src/main_window.cpp
+#, python-brace-format
+msgid "Uninstall ({count})"
+msgstr "Eliminar ({count})"
+
+#: src/main_window.cpp
+msgid "Uninstalling..."
+msgstr "Eliminando..."
+
+#: src/main_window.cpp
+#, python-brace-format
+msgid "Uninstall \"{name}\"?"
+msgstr "¿Desinstalar «{name}»?"
+
+#: src/main_window.cpp
+#, python-brace-format
+msgid "Package {package} ({manager}) will be removed, freeing {size}. The list will reload automatically when finished."
+msgstr "Se eliminará el paquete {package} ({manager}), liberando {size}. El listado se recargará automáticamente al finalizar."
+
+#: src/main_window.cpp
+#, python-brace-format
+msgid "Package {package} ({manager}) will be removed. The list will reload automatically when finished."
+msgstr "Se eliminará el paquete {package} ({manager}). El listado se recargará automáticamente al finalizar."
+
+#: src/main_window.cpp
+#, python-brace-format
+msgid "Uninstall {n} application?"
+msgid_plural "Uninstall {n} applications?"
+msgstr[0] "¿Desinstalar {n} aplicación?"
+msgstr[1] "¿Desinstalar {n} aplicaciones?"
+
+#: src/main_window.cpp
+#, python-brace-format
+msgid "All selected packages will be removed regardless of package manager ({size} estimated). The list will reload automatically when finished."
+msgstr "Se desinstalarán todos los paquetes seleccionados sin importar su gestor ({size} estimados). El listado se recargará automáticamente al finalizar."
+
+#: src/main_window.cpp
+msgid "All selected packages will be removed regardless of package manager. The list will reload automatically when finished."
+msgstr "Se desinstalarán todos los paquetes seleccionados sin importar su gestor. El listado se recargará automáticamente al finalizar."
+
+#: src/main_window.cpp
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: src/package_scanner.cpp
+msgid "Flatpak (User)"
+msgstr "Flatpak (Usuario)"
+
+#: src/package_scanner.cpp
+msgid "Flatpak (System)"
+msgstr "Flatpak (Sistema)"
+
+#: src/package_scanner.cpp
+#, python-brace-format
+msgid "Application packaged with Flatpak ({id})."
+msgstr "Aplicación empaquetada con Flatpak ({id})."
+
+#: src/package_scanner.cpp
+#, python-brace-format
+msgid "Sandboxed Snap package at /snap/{name}."
+msgstr "Paquete Snap aislado en /snap/{name}."
+
+#: src/package_scanner.cpp
+#, python-brace-format
+msgid "Tool or application built and installed with Cargo ({name})."
+msgstr "Herramienta o aplicación compilada e instalada con Cargo ({name})."
+
+#: src/package_scanner.cpp
+#, python-brace-format
+msgid "Binary installed in ~/.cargo/bin/{name}."
+msgstr "Binario instalado en ~/.cargo/bin/{name}."
+
+#: src/package_scanner.cpp
+#, python-brace-format
+msgid "Portable AppImage application located in {dir}."
+msgstr "Aplicación portátil en formato AppImage ubicada en {dir}."
+
+#: src/package_scanner.cpp
+#, python-brace-format
+msgid "Application installed via APT ({pkg})."
+msgstr "Aplicación instalada mediante APT ({pkg})."
+
+#: src/package_scanner.cpp
+msgid "Local entry"
+msgstr "Entrada local"
+
+#: src/package_scanner.cpp
+#, python-brace-format
+msgid "Launcher at {path}."
+msgstr "Lanzador en {path}."
+
+#: src/package_uninstaller.cpp
+msgid "Uninstalling APT packages..."
+msgstr "Desinstalando paquetes APT..."
+
+#: src/package_uninstaller.cpp
+msgid "Uninstalling Flatpak applications (user)..."
+msgstr "Desinstalando aplicaciones Flatpak (usuario)..."
+
+#: src/package_uninstaller.cpp
+msgid "Uninstalling Flatpak applications (system)..."
+msgstr "Desinstalando aplicaciones Flatpak (sistema)..."
+
+#: src/package_uninstaller.cpp
+msgid "Uninstalling Snap packages..."
+msgstr "Desinstalando paquetes Snap..."
+
+#: src/package_uninstaller.cpp
+msgid "Uninstalling Cargo packages..."
+msgstr "Desinstalando paquetes Cargo..."
+
+#: src/package_uninstaller.cpp
+msgid "Removing Cargo binaries..."
+msgstr "Eliminando binarios Cargo..."
+
+#: src/package_uninstaller.cpp
+msgid "Removing application files..."
+msgstr "Eliminando archivos de aplicación..."
+
+#: src/package_uninstaller.cpp
+msgid "Removing system files..."
+msgstr "Eliminando archivos del sistema..."
+
+#: src/package_uninstaller.cpp
+msgid "Authorization canceled or tool unavailable."
+msgstr "Autorización cancelada o herramienta no disponible."
+
+#: src/package_uninstaller.cpp
+#, python-brace-format
+msgid "Exit code {code}"
+msgstr "Código de salida {code}"
+
+#: src/package_uninstaller.cpp
+#, python-brace-format
+msgid "Could not start: {program}"
+msgstr "No se pudo iniciar: {program}"
+
+#: src/package_uninstaller.cpp
+#, python-brace-format
+msgid "{n} application uninstalled"
+msgid_plural "{n} applications uninstalled"
+msgstr[0] "{n} aplicación desinstalada"
+msgstr[1] "{n} aplicaciones desinstaladas"
+
+#: src/package_uninstaller.cpp
+#, python-brace-format
+msgid "{size} freed"
+msgstr "{size} liberados"
+
+#: src/package_uninstaller.cpp
+msgid "Could not complete uninstallation"
+msgstr "No se pudo completar la desinstalación"
+
+#: data/CuteUninstaller.desktop
+msgid "CuteUninstaller"
+msgstr "CuteUninstaller"
+
+#: data/CuteUninstaller.desktop
+msgid "View and uninstall installed applications across all package managers"
+msgstr "Visualiza y desinstala aplicaciones instaladas desde cualquier gestor de paquetes"
+
+#: data/CuteUninstaller.desktop
+msgid "apps;uninstall;apt;flatpak;snap;appimage;cargo;packages;"
+msgstr "apps;aplicaciones;desinstalar;apt;flatpak;snap;appimage;cargo;paquetes;"

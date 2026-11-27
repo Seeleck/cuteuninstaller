@@ -1,0 +1,10 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: cuteuninstaller
+Upstream-Contact: Joseba Gómez <https://www.josebagomez.com>
+Source: https://www.josebagomez.com
+
+Files: *
+Copyright: 2026 Joseba Gómez
+License: BSD-3-Clause
+ On Debian systems, the complete text of the BSD 3-Clause license can be
+ found in the project's LICENSE file and in `/usr/share/common-licenses/BSD'.

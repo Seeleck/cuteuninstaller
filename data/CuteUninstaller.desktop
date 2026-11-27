@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Name=CuteUninstaller
+Comment=View and uninstall installed applications across all package managers
+Exec=cuteuninstaller
+Icon=cuteuninstaller
+Terminal=false
+Type=Application
+Categories=System;PackageManager;Settings;
+Keywords=apps;uninstall;apt;flatpak;snap;appimage;cargo;packages;
+StartupNotify=true
+StartupWMClass=CuteUninstaller
